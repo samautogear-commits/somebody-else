@@ -14,7 +14,7 @@ You wake up on a ship that has been flying for two hundred and eleven years. The
 - Three flights in a small starfighter that end in crash landings
 - All characters speak, with subtitles
 
-**Free download for Windows:** [latest release](https://github.com/samautogear-commits/somebody-else/releases/latest)
+**[Free download for Windows (825 MB)](https://github.com/samautogear-commits/somebody-else/releases/download/v0.1/SomebodyElse-0.1.zip)** · [all versions](https://github.com/samautogear-commits/somebody-else/releases)
 
 | | |
 |---|---|
